@@ -8,7 +8,7 @@ Official desktop application releases for macOS and Windows.
 
 | Application | Latest Version | Platforms | Overview | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **ZASnap** | `v1.0.12` | macOS, Windows | Fast screen capture, annotation, Video/GIF recording, OCR, background removal, and instant screen translation. | [Download ZASnap](https://github.com/tanthuan031/za-releases/releases?q=zasnap) |
+| **ZASnap** | `v1.0.0` | macOS, Windows | Fast screen capture, annotation, Video/GIF recording, OCR, background removal, and instant screen translation. | [Download ZASnap](https://github.com/tanthuan031/za-releases/releases?q=zasnap) |
 
 ---
 
