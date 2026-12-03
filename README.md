@@ -9,6 +9,7 @@ Official desktop application releases for macOS and Windows.
 | Application | Latest Version | Platforms | Overview | Download |
 | :--- | :--- | :--- | :--- | :--- |
 | **ZASnap** | `v1.0.6` | macOS, Windows | Fast screen capture, annotation, Video/GIF recording, OCR, background removal, and instant screen translation. | [Download ZASnap](https://github.com/tanthuan031/za-releases/releases?q=zasnap) |
+| **ZAReup** | `v1.0.0` | macOS, Windows | All-in-one video translation, voiceover dubbing, subtitle editor, framing, and publishing studio. | [Download ZAReup](https://github.com/tanthuan031/za-releases/releases?q=zareup) |
 
 ---
 
@@ -31,6 +32,27 @@ Official desktop application releases for macOS and Windows.
 #### Windows
 1. Download the Windows installer (`.exe` or `.msi`) from [Releases](https://github.com/tanthuan031/za-releases/releases?q=zasnap).
 2. Run the installer and open **ZASnap** from the Start Menu or System Tray.
+
+---
+
+## ZAReup
+
+**ZAReup** is an all-in-one desktop studio for video downloading, subtitle extraction, translation, voiceover dubbing, framing, and publishing on macOS and Windows.
+
+### Highlights
+- **Step-by-Step Dubbing Studio:** Extract dialogue from speech or on-screen text, translate into your target language, generate natural voiceovers, and preview everything on a multi-track timeline.
+- **Framing, Subtitles & Overlays:** Customize aspect ratios, background fill, subtitle styling, blur masks, and watermarks with real-time preview.
+- **Batch & Publishing Tools:** Trim clips, manage voice packs, and publish finished videos effortlessly.
+
+### Installation
+
+#### macOS
+1. Download the `.dmg` installer for your Mac (Apple Silicon or Intel) from [Releases](https://github.com/tanthuan031/za-releases/releases?q=zareup).
+2. Open the `.dmg` file and drag **ZAReup** to your **Applications** folder.
+
+#### Windows
+1. Download the Windows installer (`.exe`) from [Releases](https://github.com/tanthuan031/za-releases/releases?q=zareup).
+2. Run the installer and open **ZAReup** from the Start Menu.
 
 ---
 
