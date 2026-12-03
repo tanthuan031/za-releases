@@ -10,6 +10,7 @@ Official desktop application releases for macOS and Windows.
 | :--- | :--- | :--- | :--- | :--- |
 | **ZASnap** | `v1.0.6` | macOS, Windows | Fast screen capture, annotation, Video/GIF recording, OCR, background removal, and instant screen translation. | [Download ZASnap](https://github.com/tanthuan031/za-releases/releases?q=zasnap) |
 | **ZAReup** | `v1.0.0` | macOS, Windows | All-in-one video translation, voiceover dubbing, subtitle editor, framing, and publishing studio. | [Download ZAReup](https://github.com/tanthuan031/za-releases/releases?q=zareup) |
+| **ZACode** | `v1.0.0` | macOS (Apple Silicon), Windows | Parallel AI coding workspace with isolated Git worktrees, built-in terminals, diff review, and preview browser. | [Download ZACode](https://github.com/tanthuan031/za-releases/releases?q=za-code) |
 
 ---
 
@@ -53,6 +54,27 @@ Official desktop application releases for macOS and Windows.
 #### Windows
 1. Download the Windows installer (`.exe`) from [Releases](https://github.com/tanthuan031/za-releases/releases?q=zareup).
 2. Run the installer and open **ZAReup** from the Start Menu.
+
+---
+
+## ZACode
+
+**ZACode** is a desktop workspace built for parallel AI-assisted development on macOS (Apple Silicon) and Windows.
+
+### Highlights
+- **Isolated Parallel Workspaces:** Run multiple tasks side by side in separate Git worktrees without branch conflicts.
+- **Integrated Terminal & Diff Review:** Launch coding agents, inspect file diffs, and manage source control in one place.
+- **Built-in Preview & System Monitor:** Preview local web apps alongside your code and monitor real-time CPU, RAM, and GPU usage.
+
+### Installation
+
+#### macOS
+1. Download the `.dmg` installer for Apple Silicon from [Releases](https://github.com/tanthuan031/za-releases/releases?q=za-code).
+2. Open the `.dmg` file and drag **ZACode** to your **Applications** folder.
+
+#### Windows
+1. Download the Windows installer (`.exe`) from [Releases](https://github.com/tanthuan031/za-releases/releases?q=za-code).
+2. Run the installer and open **ZACode** from the Start Menu.
 
 ---
 
