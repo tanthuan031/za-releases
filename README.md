@@ -10,7 +10,7 @@ Official desktop application releases for macOS and Windows.
 | :--- | :--- | :--- | :--- | :--- |
 | **ZASnap** | `v1.0.6` | macOS, Windows | Fast screen capture, annotation, Video/GIF recording, OCR, background removal, and instant screen translation. | [Download ZASnap](https://github.com/tanthuan031/za-releases/releases?q=zasnap) |
 | **ZAReup** | `v1.0.0` | macOS, Windows | All-in-one video translation, voiceover dubbing, subtitle editor, framing, and publishing studio. | [Download ZAReup](https://github.com/tanthuan031/za-releases/releases?q=zareup) |
-| **ZACode** | `v1.0.0` | macOS (Apple Silicon), Windows | Parallel AI coding workspace with isolated Git worktrees, built-in terminals, diff review, and preview browser. | [Download ZACode](https://github.com/tanthuan031/za-releases/releases?q=za-code) |
+| **ZACode** | `v1.0.1` | macOS (Apple Silicon), Windows | Parallel AI coding workspace with isolated Git worktrees, built-in terminals, diff review, and preview browser. | [Download ZACode](https://github.com/tanthuan031/za-releases/releases?q=za-code) |
 
 ---
 
