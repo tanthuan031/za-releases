@@ -11,6 +11,7 @@ Official desktop application releases for macOS and Windows.
 | **ZASnap** | `v1.0.8` | macOS, Windows | Fast screen capture, annotation, Video/GIF recording, OCR, background removal, and instant screen translation. | [Download ZASnap](https://github.com/tanthuan031/za-releases/releases/tag/zasnap-v1.0.8) |
 | **ZAReup** | `v1.0.16` | macOS, Windows | All-in-one video translation, voiceover dubbing, subtitle editor, framing, and publishing studio. | [Download ZAReup](https://github.com/tanthuan031/za-releases/releases/tag/zareup-v1.0.16) |
 | **ZACode** | `v1.0.10` | macOS (Apple Silicon), Windows | Parallel AI coding workspace with isolated Git worktrees, built-in terminals, diff review, and preview browser. | [Download ZACode](https://github.com/tanthuan031/za-releases/releases/tag/za-code-v1.0.10) |
+| **ZAMirror** | `v1.0.0` | macOS | Real-time iPhone, iPad, and Android screen mirroring, control, and recording studio. | [Download ZAMirror](https://github.com/tanthuan031/za-releases/releases/tag/zamirror-v1.0.0) |
 
 ---
 
@@ -78,6 +79,23 @@ Official desktop application releases for macOS and Windows.
 
 ---
 
+## ZAMirror
+
+**ZAMirror** is a desktop studio for real-time iPhone, iPad, and Android screen mirroring, control, and recording with zero phone app installation.
+
+### Highlights
+- **Smooth 60fps Mirroring:** Mirror iOS (USB) and Android (USB & Wi-Fi) screens with proportional device frames, rotation, and Always-on-Top mode.
+- **Full Device Control:** Control Android devices with mouse, touch, scroll, keyboard input, hardware navigation keys, clipboard sync, and drag-and-drop APK install.
+- **Capture & Recording:** Take instant PNG screenshots to clipboard or file and record live screen sessions directly from the workspace.
+
+### Installation
+
+#### macOS
+1. Download the `.dmg` installer for your Mac (Apple Silicon or Intel) from [Releases](https://github.com/tanthuan031/za-releases/releases?q=zamirror).
+2. Open the `.dmg` file and drag **ZAMirror** to your **Applications** folder.
+3. Allow camera/device capture access when prompted in **System Settings → Privacy & Security** to mirror iOS devices over USB.
+
+---
 ## Support
 
 Need help or want to report a bug? Please open an issue in this repository.
